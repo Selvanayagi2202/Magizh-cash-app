@@ -1,0 +1,13 @@
+{
+  "id": "/Magizh-cash-app/",
+  "name": "Magizh Info Tech Cash Denomination",
+  "short_name": "Magizh Cash",
+  "description": "Cash Denomination Calculator",
+  "start_url": "/Magizh-cash-app/",
+  "scope": "/Magizh-cash-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1220",
+  "theme_color": "#0B1220",
+  "lang": "en-IN"
+}
